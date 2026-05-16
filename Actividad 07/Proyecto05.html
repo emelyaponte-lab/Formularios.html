@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reserva de Laboratorio</title>
+</head>
+<body>
+
+    <h1>Reserva de Laboratorio</h1>
+
+    <form action="/action_page.php">
+
+        <label for="inicio">Hora de Inicio:</label>
+        <input type="time" id="inicio" name="inicio"><br><br>
+
+        <label for="alumnos">Cantidad de Alumnos (Máx. 30):</label>
+        <input type="number" id="alumnos" name="alumnos" 
+               min="1" max="30"><br><br>
+
+        <label for="software">Software Requerido (Ctrl + clic para varios):</label><br>
+        <select id="software" name="software" multiple size="4">
+            <option value="vscode">Visual Studio Code</option>
+            <option value="sql">SQL Server</option>
+            <option value="jdk">JDK 17</option>
+            <option value="python">Python 3.10</option>
+        </select><br><br>
+
+        <input type="submit" value="Reservar">
+        <input type="reset" value="Limpiar Formulario">
+
+    </form>
+
+</body>
+</html>

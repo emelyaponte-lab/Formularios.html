@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Registro para Evento</title>
+</head>
+<body>
+
+    <h1>Registro TechConf 2026</h1>
+
+    <form action="/action_page.php">
+
+        <label for="nombre">Nombre Completo:</label><br>
+        <input type="text" id="nombre" name="nombre" 
+               placeholder="Ej. Juan Pérez"><br><br>
+
+        <label for="email">Correo Electrónico:</label><br>
+        <input type="email" id="email" name="email" 
+               placeholder="juan@correo.com"><br><br>
+
+        <label for="perfil">Perfil (LinkedIn/GitHub):</label><br>
+        <input type="url" id="perfil" name="perfil" 
+               placeholder="https://github.com/usuario"><br><br>
+
+        <label for="charla">Seleccione Categoría de Charla:</label><br>
+        <select id="charla" name="charla">
+            <optgroup label="Frontend">
+                <option value="react">React Hooks Avanzado</option>
+                <option value="css">CSS Grid y Flexbox</option>
+            </optgroup>
+            <optgroup label="Backend">
+                <option value="node">Microservicios con Node.js</option>
+                <option value="sql">Optimización de Queries SQL</option>
+            </optgroup>
+            <optgroup label="IA">
+                <option value="ml">Machine Learning Aplicado</option>
+                <option value="nlp">Procesamiento de Lenguaje Natural</option>
+            </optgroup>
+        </select><br><br>
+
+        <label>Talleres de interés:</label><br>
+        <input type="checkbox" id="ia" name="taller" value="IA">
+        <label for="ia">Inteligencia Artificial</label><br>
+        <input type="checkbox" id="cyber" name="taller" value="Cyber">
+        <label for="cyber">Ciberseguridad</label><br><br>
+
+        <input type="submit" value="Registrar Asistencia">
+
+    </form>
+
+</body>
+</html>

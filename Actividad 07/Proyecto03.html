@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Evaluación de Desempeño</title>
+</head>
+<body>
+
+    <h1>Evaluación de Desempeño</h1>
+
+    <form action="/action_page.php">
+
+        <label for="departamento">Departamento:</label><br>
+        <input type="text" id="departamento" name="departamento" 
+               list="deps"><br><br>
+        <datalist id="deps">
+            <option value="Recursos Humanos">
+            <option value="Tecnología">
+            <option value="Finanzas">
+            <option value="Marketing">
+            <option value="Operaciones">
+        </datalist>
+
+        <label for="productividad">Productividad (1 al 10):</label><br>
+        <input type="range" id="productividad" name="productividad" 
+               min="1" max="10" value="5"><br><br>
+
+        <label>Nivel de satisfacción del líder:</label><br>
+        <input type="radio" id="alta" name="satisfaccion" value="Alta">
+        <label for="alta">Alta</label>
+        <input type="radio" id="media" name="satisfaccion" value="Media">
+        <label for="media">Media</label><br><br>
+
+        <label for="observaciones">Observaciones (Máx. 200 caracteres):</label><br>
+        <textarea id="observaciones" name="observaciones" 
+                  rows="4" cols="30" 
+                  maxlength="200" 
+                  placeholder="Escriba aquí..."></textarea><br><br>
+
+        <input type="submit" value="Enviar Evaluación">
+
+    </form>
+
+</body>
+</html>
